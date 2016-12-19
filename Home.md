@@ -29,7 +29,7 @@ Screens from the free gallery script
 
 While browsing a category admin can click "Upload photos", an upload form will appear on same page.
 
-![Free php gallery - category page](http://www.adriantnt.com/demos/free-php-gallery)
+![Free php gallery - category page](http://www.adriantnt.com/products/free-php-gallery/preview-category-page.jpg)
 
 If admin clicks "Edit photos", then you get the editing page where you can change photo title, description, move the photo or select it as cover for that category.
 
@@ -37,7 +37,7 @@ If admin clicks "Edit photos", then you get the editing page where you can chang
 
 Admin can manage categories, rename them, add new categories, etc.
 
-Free php gallery - preview manage categories
+![Free php gallery - preview manage categories](http://www.adriantnt.com/products/free-php-gallery/preview-admin-categories.jpg)
 
 Download Free PHP Gallery Open the Free PHP Gallery demo  
 
