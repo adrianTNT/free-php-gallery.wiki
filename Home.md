@@ -1,17 +1,18 @@
 Free php gallery is a free php script that allows you to upload and display photos on your website in a clean elegant way.
 
-Gallery features
+## Gallery features
 
-Extremly easy to install on your website (just copy files)
-No database required, categories are folders, photo title is the file name.
-Admin can upload photos from web interface
-Create, rename, delete photos and categories from web interface.
-Select the cover for each category.
-Select your own size for photos and small thumbnails.
-You can regenerate thumbnails if you later decide to change their size.
-When small thumbnails are clicked, the galery opens in a full-page mode where images are displayed at full size.
-The gallery html code complies with W3C code validation standards.
-New in version 1.1
+* Extremly easy to install on your website (just copy files)
+* No database required, categories are folders, photo title is the file name.
+* Admin can upload photos from web interface
+* Create, rename, delete photos and categories from web interface.
+* Select the cover for each category.
+* Select your own size for photos and small thumbnails.
+* You can regenerate thumbnails if you later decide to change their size.
+* When small thumbnails are clicked, the galery opens in a full-page mode where images are displayed at full size.
+* The gallery html code complies with W3C code validation standards.
+
+## New in version 1.1
 
 Supports special characters in image names and folder names
 Allows uploading multiple images by FTP
