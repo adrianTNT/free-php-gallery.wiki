@@ -18,7 +18,7 @@ Supports special characters in image names and folder names
 Allows uploading multiple images by FTP
 Download Free PHP Gallery Open the Free PHP Gallery demo  
 
-Using the Free PHP Gallery
+## Using the Free PHP Gallery
 
 You will receive a zip file, unpack this file and upload the files on your site in any directory.
 Have a look at settings.php and change admin user / password and thumbnail size.
@@ -26,7 +26,7 @@ Visit the folder on your website where you uploaded the gallery and click "admin
 You can now see the admin pages that allows you to manage your categories.
 To upload new photos, visit any category and click "Upload Photos".
 
-Screens from the free gallery script
+## Screens from the free gallery script
 
 While browsing a category admin can click "Upload photos", an upload form will appear on same page.
 
