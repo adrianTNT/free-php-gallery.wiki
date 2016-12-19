@@ -1,4 +1,4 @@
-[Free PHP Gallery](http://www.adriantnt.com/products/free-php-gallery/) is a free php script that allows you to upload and display photos on your website in a clean elegant way.
+[Free PHP Gallery](http://www.adriantnt.com/products/free-php-gallery/) is a free php script that allows you to upload and display photos on your website in a clean elegant way ([see demo](http://www.adriantnt.com/demos/free-php-gallery/)).
 
 ## Gallery features
 
